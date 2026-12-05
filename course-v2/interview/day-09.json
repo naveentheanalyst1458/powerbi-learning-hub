@@ -1,0 +1,30 @@
+[
+  {
+    "question": "How calculate profit?",
+    "answer": "Sales minus cost; gross profit if cost is product cost."
+  },
+  {
+    "question": "How calculate margin?",
+    "answer": "DIVIDE profit by sales; format as percent."
+  },
+  {
+    "question": "Why DIVIDE?",
+    "answer": "Handles zero/blank denominator safely."
+  },
+  {
+    "question": "What is RELATED?",
+    "answer": "Retrieve a value through a suitable relationship."
+  },
+  {
+    "question": "What is filter context?",
+    "answer": "The data considered by an expression."
+  },
+  {
+    "question": "What is CALCULATE?",
+    "answer": "Evaluates in modified filter context."
+  },
+  {
+    "question": "What is YTD?",
+    "answer": "Accumulated value from start of year through reporting date."
+  }
+]

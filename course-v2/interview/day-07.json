@@ -1,0 +1,26 @@
+[
+  {
+    "question": "COUNT vs COUNTA?",
+    "answer": "COUNTA supports Boolean values; both skip blanks."
+  },
+  {
+    "question": "COUNT vs COUNTROWS?",
+    "answer": "COUNT counts supported non-blank column values; COUNTROWS counts table records."
+  },
+  {
+    "question": "What is COUNTX?",
+    "answer": "Evaluates an expression for each row and counts supported non-blank results."
+  },
+  {
+    "question": "Does DISTINCTCOUNT include blank?",
+    "answer": "Yes, as one distinct value."
+  },
+  {
+    "question": "Count unique known customers?",
+    "answer": "DISTINCTCOUNTNOBLANK on Customer ID."
+  },
+  {
+    "question": "Can we sum branch distinct counts?",
+    "answer": "Not necessarily; customers may overlap."
+  }
+]

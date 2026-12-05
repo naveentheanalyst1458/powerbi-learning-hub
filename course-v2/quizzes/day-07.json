@@ -1,0 +1,65 @@
+{
+  "title": "DAX Count Functions",
+  "resultTitle": "Day 7 · DAX Count Functions",
+  "passPercent": 80,
+  "markCompleteOnPass": false,
+  "scoreStorageKey": "alh-full-course-preview-day-07-score",
+  "questions": [
+    {
+      "question": "Count every record?",
+      "options": [
+        "COUNTROWS",
+        "COUNT",
+        "COUNTA",
+        "DISTINCTCOUNT"
+      ],
+      "correct": 0,
+      "why": "COUNTROWS counts rows."
+    },
+    {
+      "question": "Unique IDs without blanks?",
+      "options": [
+        "DISTINCTCOUNT",
+        "DISTINCTCOUNTNOBLANK",
+        "COUNTROWS",
+        "COUNT"
+      ],
+      "correct": 1,
+      "why": "Excludes missing IDs."
+    },
+    {
+      "question": "Non-blank Boolean values?",
+      "options": [
+        "SUM",
+        "COUNTX",
+        "COUNTA",
+        "COUNT"
+      ],
+      "correct": 2,
+      "why": "COUNTA supports Boolean."
+    },
+    {
+      "question": "Evaluate an expression per row and count non-blank numeric results?",
+      "options": [
+        "COUNTROWS",
+        "DISTINCTCOUNT",
+        "SUM",
+        "COUNTX"
+      ],
+      "correct": 3,
+      "why": "COUNTX iterates."
+    },
+    {
+      "question": "Unique values including BLANK?",
+      "options": [
+        "DISTINCTCOUNT",
+        "DISTINCTCOUNTNOBLANK",
+        "COUNTROWS",
+        "COUNTA"
+      ],
+      "correct": 0,
+      "why": "BLANK is a distinct value."
+    }
+  ],
+  "reviewStatus": "consolidated question wording; review in preview"
+}

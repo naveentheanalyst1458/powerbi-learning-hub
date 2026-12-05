@@ -1,0 +1,65 @@
+{
+  "title": "Business Calculations Using DAX",
+  "resultTitle": "Day 9 · Business Calculations Using DAX",
+  "passPercent": 80,
+  "markCompleteOnPass": false,
+  "scoreStorageKey": "alh-full-course-preview-day-09-score",
+  "questions": [
+    {
+      "question": "Gross profit formula?",
+      "options": [
+        "Sales minus product cost",
+        "Sales plus cost",
+        "Cost divided by sales",
+        "Sales count"
+      ],
+      "correct": 0,
+      "why": "Gross profit subtracts cost of goods."
+    },
+    {
+      "question": "Which function retrieves related unit cost?",
+      "options": [
+        "DISTINCTCOUNT",
+        "RELATED",
+        "COUNTROWS",
+        "TOTALYTD"
+      ],
+      "correct": 1,
+      "why": "RELATED follows the relationship."
+    },
+    {
+      "question": "What does DIVIDE return for zero denominator by default?",
+      "options": [
+        "Infinity",
+        "Always 1",
+        "BLANK",
+        "Always 100"
+      ],
+      "correct": 2,
+      "why": "DIVIDE safely handles zero."
+    },
+    {
+      "question": "What does CALCULATE modify?",
+      "options": [
+        "CSV filename",
+        "Chart colour",
+        "Workspace role",
+        "Filter context"
+      ],
+      "correct": 3,
+      "why": "It evaluates in modified filter context."
+    },
+    {
+      "question": "YTD means?",
+      "options": [
+        "Accumulated from year start to reporting date",
+        "Only the current day",
+        "Only the current month",
+        "All future sales"
+      ],
+      "correct": 0,
+      "why": "YTD accumulates through the date."
+    }
+  ],
+  "reviewStatus": "consolidated question wording; review in preview"
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "question": "SUM vs SUMX?",
+    "answer": "SUM adds a column; SUMX evaluates and adds row expressions."
+  },
+  {
+    "question": "Why iterator?",
+    "answer": "SUMX evaluates the expression across rows."
+  },
+  {
+    "question": "Can SUM multiply two columns directly?",
+    "answer": "No. It accepts a column reference."
+  },
+  {
+    "question": "Can SUM and SUMX agree?",
+    "answer": "Yes, when adding the same row-level amounts."
+  },
+  {
+    "question": "Which is better?",
+    "answer": "Depends on the calculation and model."
+  },
+  {
+    "question": "How can SUMX reduce stored columns?",
+    "answer": "Calculate and aggregate within a measure."
+  }
+]

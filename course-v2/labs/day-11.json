@@ -1,0 +1,41 @@
+{
+  "status": "specification; renderer pending",
+  "activities": [
+    {
+      "type": "validation-scenarios",
+      "overallSales": 23000,
+      "cases": [
+        {
+          "label": "Correct",
+          "value": 23000
+        },
+        {
+          "label": "Duplicate S005",
+          "value": 25000
+        },
+        {
+          "label": "Sum of repeated branch rows (missing relationship)",
+          "value": 69000
+        },
+        {
+          "label": "Bengaluru filter",
+          "value": 11000
+        }
+      ]
+    },
+    {
+      "type": "project-checklist",
+      "steps": [
+        "BRD",
+        "Preparation",
+        "Model",
+        "DAX",
+        "Overview",
+        "Detailed analysis",
+        "Validation",
+        "Observations",
+        "Handover"
+      ]
+    }
+  ]
+}

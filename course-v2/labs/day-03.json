@@ -1,0 +1,45 @@
+{
+  "status": "specification; renderer pending",
+  "activities": [
+    {
+      "type": "before-after-grouping",
+      "before": {
+        "Bengaluru": 10000,
+        "Bangalore": 1000,
+        "Mysuru": 5000,
+        " Mysuru ": 2000,
+        "Hassan": 5000
+      },
+      "after": {
+        "Bengaluru": 11000,
+        "Mysuru": 7000,
+        "Hassan": 5000
+      }
+    },
+    {
+      "type": "decision",
+      "prompt": "A price is missing. What do you do?",
+      "choices": [
+        "Replace with zero",
+        "Immediately delete",
+        "Verify with source/business"
+      ],
+      "correct": 2
+    },
+    {
+      "type": "duplicate-toggle",
+      "amount": 2000,
+      "before": 4000,
+      "after": 2000
+    },
+    {
+      "type": "reconciliation",
+      "counts": [
+        13,
+        12,
+        11,
+        10
+      ]
+    }
+  ]
+}

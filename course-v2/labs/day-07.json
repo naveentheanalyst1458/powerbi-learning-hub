@@ -1,0 +1,66 @@
+{
+  "status": "specification; renderer pending",
+  "activities": [
+    {
+      "type": "count-explorer",
+      "rows": [
+        [
+          "S001",
+          "C101",
+          10,
+          true
+        ],
+        [
+          "S002",
+          "C102",
+          5,
+          false
+        ],
+        [
+          "S003",
+          "C101",
+          8,
+          true
+        ],
+        [
+          "S004",
+          "C103",
+          3,
+          true
+        ],
+        [
+          "S005",
+          null,
+          2,
+          false
+        ],
+        [
+          "S006",
+          "C102",
+          null,
+          null
+        ]
+      ],
+      "functions": [
+        "COUNT",
+        "COUNTA",
+        "COUNTX",
+        "COUNTROWS",
+        "DISTINCTCOUNT",
+        "DISTINCTCOUNTNOBLANK"
+      ],
+      "expected": [
+        5,
+        5,
+        3,
+        6,
+        4,
+        3
+      ],
+      "thresholdRange": [
+        1,
+        12
+      ]
+    }
+  ]
+}

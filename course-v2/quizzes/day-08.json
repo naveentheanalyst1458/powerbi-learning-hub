@@ -1,0 +1,65 @@
+{
+  "title": "DAX SUM and SUMX",
+  "resultTitle": "Day 8 · DAX SUM and SUMX",
+  "passPercent": 80,
+  "markCompleteOnPass": false,
+  "scoreStorageKey": "alh-full-course-preview-day-08-score",
+  "questions": [
+    {
+      "question": "Aggregate an existing Quantity column?",
+      "options": [
+        "SUM",
+        "DISTINCTCOUNT",
+        "COUNT",
+        "COUNTX"
+      ],
+      "correct": 0,
+      "why": "Simple SUM is appropriate."
+    },
+    {
+      "question": "Revenue from Quantity and Price without a column?",
+      "options": [
+        "DISTINCTCOUNT",
+        "SUMX",
+        "COUNTROWS",
+        "COUNTA"
+      ],
+      "correct": 1,
+      "why": "Use a row expression."
+    },
+    {
+      "question": "Which accepts table and expression?",
+      "options": [
+        "COUNT",
+        "DISTINCTCOUNT",
+        "SUMX",
+        "SUM"
+      ],
+      "correct": 2,
+      "why": "SUMX iterates over rows."
+    },
+    {
+      "question": "Does SUM respond to a slicer as a measure?",
+      "options": [
+        "No, never",
+        "Only in a calculated column",
+        "Only after publishing",
+        "Yes, with applicable filter context"
+      ],
+      "correct": 3,
+      "why": "SUM measures evaluate in context."
+    },
+    {
+      "question": "Correct revenue formula?",
+      "options": [
+        "SUMX(Sales, Sales[Quantity] * Sales[Unit Price])",
+        "SUM(Sales[Quantity]) * SUM(Sales[Unit Price])",
+        "COUNTROWS(Sales)",
+        "SUM(Sales[Unit Price])"
+      ],
+      "correct": 0,
+      "why": "Multiply each pair before summing."
+    }
+  ],
+  "reviewStatus": "consolidated question wording; review in preview"
+}

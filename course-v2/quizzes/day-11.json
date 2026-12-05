@@ -1,0 +1,65 @@
+{
+  "title": "End-to-End Power BI Project",
+  "resultTitle": "Day 11 · End-to-End Power BI Project",
+  "passPercent": 80,
+  "markCompleteOnPass": false,
+  "scoreStorageKey": "alh-full-course-preview-day-11-score",
+  "questions": [
+    {
+      "question": "What is the first project step?",
+      "options": [
+        "Understand requirements",
+        "Select colours",
+        "Publish report",
+        "Create every measure"
+      ],
+      "correct": 0,
+      "why": "Start with the business problem."
+    },
+    {
+      "question": "What is UAT?",
+      "options": [
+        "User Analytics Tool",
+        "User Acceptance Testing",
+        "Unit Amount Total",
+        "Universal Access Table"
+      ],
+      "correct": 1,
+      "why": "Business users confirm requirements."
+    },
+    {
+      "question": "Sales mismatch: first check?",
+      "options": [
+        "Delete the model",
+        "Change chart type",
+        "Compare the same period and filter conditions",
+        "Change all measures to SUMX"
+      ],
+      "correct": 2,
+      "why": "Reconcile comparable scopes."
+    },
+    {
+      "question": "What is a valid business observation?",
+      "options": [
+        "Rice caused the entire sales change",
+        "All stores are equally profitable in real life",
+        "The company is guaranteed to grow",
+        "Rice contributes 56.5% of sample sales"
+      ],
+      "correct": 3,
+      "why": "Describe the evidence, not assumed causes."
+    },
+    {
+      "question": "What follows approval?",
+      "options": [
+        "Authorised release and maintenance",
+        "Forget refresh",
+        "Delete source files",
+        "Remove all permissions"
+      ],
+      "correct": 0,
+      "why": "Reports require ongoing support."
+    }
+  ],
+  "reviewStatus": "consolidated question wording; review in preview"
+}

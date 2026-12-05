@@ -1,0 +1,40 @@
+{
+  "status": "specification; renderer pending",
+  "activities": [
+    {
+      "type": "service-publish-simulator",
+      "workspaces": [
+        "My Workspace",
+        "Sales Training Workspace"
+      ],
+      "items": [
+        "Report",
+        "Semantic Model"
+      ],
+      "tiles": {
+        "Total Sales": 23000,
+        "Gross Profit": 6900,
+        "Gross Margin": "30%",
+        "Transactions": 10
+      }
+    },
+    {
+      "type": "refresh-troubleshooting",
+      "cases": [
+        "Gateway offline",
+        "Invalid credentials",
+        "Source file moved",
+        "Column renamed"
+      ]
+    },
+    {
+      "type": "rls-simulation",
+      "roleSales": {
+        "Business Owner": 23000,
+        "Bengaluru Manager": 11000,
+        "Mysuru Manager": 7000,
+        "Hassan Manager": 5000
+      }
+    }
+  ]
+}

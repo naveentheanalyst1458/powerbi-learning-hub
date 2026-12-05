@@ -1,0 +1,30 @@
+[
+  {
+    "question": "What is DAX?",
+    "answer": "Data Analysis Expressions, the model calculation language."
+  },
+  {
+    "question": "Why DAX?",
+    "answer": "Custom reusable business calculations."
+  },
+  {
+    "question": "What is a measure?",
+    "answer": "Calculation evaluated as required, generally responding to context."
+  },
+  {
+    "question": "What is a calculated column?",
+    "answer": "Stored row-level expression result in an imported table."
+  },
+  {
+    "question": "Measure vs column?",
+    "answer": "Dynamic result vs stored row values."
+  },
+  {
+    "question": "What is a calculated table?",
+    "answer": "New model table defined by a DAX expression."
+  },
+  {
+    "question": "Disadvantages of calculated columns?",
+    "answer": "Possible increase in model size and refresh time."
+  }
+]

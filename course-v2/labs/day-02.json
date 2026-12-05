@@ -1,0 +1,43 @@
+{
+  "status": "specification; renderer pending",
+  "activities": [
+    {
+      "type": "interface-explorer",
+      "areas": [
+        "Ribbon",
+        "Queries pane",
+        "Data preview",
+        "Query Settings"
+      ]
+    },
+    {
+      "type": "step-preview",
+      "initial": [
+        {
+          "Sale ID": "S001",
+          "Prod_Name": "Rice",
+          "Quantity": 10,
+          "Source Note": "Counter"
+        },
+        {
+          "Sale ID": "S002",
+          "Prod_Name": "milk",
+          "Quantity": 15,
+          "Source Note": "Counter"
+        },
+        {
+          "Sale ID": "S003",
+          "Prod_Name": "Fruits",
+          "Quantity": 8,
+          "Source Note": "Counter"
+        }
+      ],
+      "steps": [
+        "Source",
+        "Remove Source Note",
+        "Rename Prod_Name to Product",
+        "Replace milk with Milk"
+      ]
+    }
+  ]
+}

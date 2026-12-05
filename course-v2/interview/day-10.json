@@ -1,0 +1,26 @@
+[
+  {
+    "question": "How choose visual?",
+    "answer": "Based on business question: comparison, trend, contribution or detail."
+  },
+  {
+    "question": "Table vs Matrix?",
+    "answer": "Flat versus grouped rows and columns with hierarchies/subtotals."
+  },
+  {
+    "question": "Card vs KPI?",
+    "answer": "Important number versus performance against goal and trend."
+  },
+  {
+    "question": "Filter levels?",
+    "answer": "Visual, page, report."
+  },
+  {
+    "question": "Filter vs slicer?",
+    "answer": "Slicer provides a visible canvas control; Filters pane supports different levels."
+  },
+  {
+    "question": "Good report?",
+    "answer": "Accurate numbers, meaningful visuals, clean layout and useful interactions."
+  }
+]

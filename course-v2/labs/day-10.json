@@ -1,0 +1,43 @@
+{
+  "status": "specification; renderer pending",
+  "activities": [
+    {
+      "type": "table-matrix-toggle",
+      "dataset": "cleaned-sales"
+    },
+    {
+      "type": "filter-scope",
+      "levels": [
+        "visual",
+        "page",
+        "report"
+      ]
+    },
+    {
+      "type": "report-simulation",
+      "dataset": "cleaned-sales",
+      "controls": [
+        "branch",
+        "product"
+      ],
+      "visuals": [
+        "sales",
+        "gross profit",
+        "margin",
+        "transactions",
+        "branch bar",
+        "product column",
+        "daily line",
+        "matrix"
+      ],
+      "blankPolicy": "explicitly label zero in simulator"
+    },
+    {
+      "type": "layout-comparison",
+      "options": [
+        "cluttered",
+        "clean"
+      ]
+    }
+  ]
+}

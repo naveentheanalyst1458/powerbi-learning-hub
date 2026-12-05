@@ -1,0 +1,72 @@
+{
+  "status": "specification; renderer pending",
+  "activities": [
+    {
+      "type": "cardinality-quiz",
+      "examples": [
+        {
+          "left": [
+            "E001",
+            "E002",
+            "E003"
+          ],
+          "right": [
+            "E001",
+            "E002",
+            "E003"
+          ],
+          "answer": "1:1"
+        },
+        {
+          "left": [
+            "P101",
+            "P102",
+            "P103"
+          ],
+          "right": [
+            "P101",
+            "P101",
+            "P102",
+            "P103"
+          ],
+          "answer": "1:*"
+        },
+        {
+          "left": [
+            "Bengaluru",
+            "Bengaluru",
+            "Mysuru",
+            "Hassan"
+          ],
+          "right": [
+            "Bengaluru",
+            "Mysuru",
+            "Mysuru",
+            "Hassan"
+          ],
+          "answer": "*:*"
+        }
+      ]
+    },
+    {
+      "type": "schema-comparison",
+      "star": [
+        "Product → Sales",
+        "Store → Sales",
+        "Calendar → Sales"
+      ],
+      "snowflake": [
+        "Category → Product → Sales",
+        "Store → Sales",
+        "Calendar → Sales"
+      ]
+    },
+    {
+      "type": "filter-direction",
+      "options": [
+        "Single",
+        "Both"
+      ]
+    }
+  ]
+}

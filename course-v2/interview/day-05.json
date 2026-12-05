@@ -1,0 +1,26 @@
+[
+  {
+    "question": "What are the relationship types?",
+    "answer": "One-to-One, One-to-Many (or Many-to-One), Many-to-Many."
+  },
+  {
+    "question": "What is Star Schema?",
+    "answer": "Dimensions directly connect to a central fact."
+  },
+  {
+    "question": "What is Snowflake?",
+    "answer": "Some dimensions connect through sub-dimensions."
+  },
+  {
+    "question": "Why prefer Star?",
+    "answer": "Simpler filter paths and analysis."
+  },
+  {
+    "question": "What is cross-filter direction?",
+    "answer": "Direction in which filters propagate."
+  },
+  {
+    "question": "Why a Date table?",
+    "answer": "Consistent filtering/grouping and time-based calculations."
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "question": "What is Power Query?",
+    "answer": "A data preparation and transformation tool."
+  },
+  {
+    "question": "What is ETL?",
+    "answer": "Extract, Transform, Load."
+  },
+  {
+    "question": "Load vs Transform Data?",
+    "answer": "Load imports using current settings; Transform Data opens the editor."
+  },
+  {
+    "question": "What are Applied Steps?",
+    "answer": "Recorded query operations repeated during refresh."
+  },
+  {
+    "question": "Does Power Query change the source?",
+    "answer": "Standard transformations change the query result, not the original file."
+  },
+  {
+    "question": "What is M?",
+    "answer": "The formula language used by Power Query."
+  }
+]

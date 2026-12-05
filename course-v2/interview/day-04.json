@@ -1,0 +1,30 @@
+[
+  {
+    "question": "What is data modelling?",
+    "answer": "Organising tables and relationships for accurate analysis."
+  },
+  {
+    "question": "Fact vs Dimension?",
+    "answer": "Facts describe events/measurements; dimensions describe attributes used for grouping and filtering."
+  },
+  {
+    "question": "What is a primary key?",
+    "answer": "A unique record identifier."
+  },
+  {
+    "question": "What is a foreign key?",
+    "answer": "A reference to another table’s key."
+  },
+  {
+    "question": "What is cardinality?",
+    "answer": "Uniqueness of the relationship columns on each side."
+  },
+  {
+    "question": "Explain One-to-Many.",
+    "answer": "One product can occur in many sales transactions."
+  },
+  {
+    "question": "What if a relationship is missing?",
+    "answer": "Filters may not propagate, causing repeated or misleading results."
+  }
+]
