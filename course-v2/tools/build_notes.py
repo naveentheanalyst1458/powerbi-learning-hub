@@ -2,6 +2,7 @@
 Run from any directory: python tools/build_notes.py (from repository root).
 """
 import json
+from html import escape
 from pathlib import Path
 import mistune
 
@@ -10,6 +11,15 @@ class LessonRenderer(mistune.HTMLRenderer):
     def heading(self, text, level, **attrs):
         # Match the approved lesson typography for Markdown section headings.
         return super().heading(text, min(level + 3, 6), **attrs)
+    def block_code(self, code, info=None):
+        markup = super().block_code(code, info)
+        if info != "dax":
+            return markup
+        # The first measure name identifies the example without repeating its formula.
+        measure = code.strip().splitlines()[0].partition("=")[0].strip()
+        label = escape(f"DAX example beginning with {measure}", quote=True)
+        return markup.replace("<pre>", f'<pre tabindex="0" role="group" aria-label="{label}">', 1)
+
     def list(self, text, ordered, **attrs):
         tag = "ol" if ordered else "ul"
         start = f' start="{int(attrs["start"])}"' if ordered and attrs.get("start") is not None else ""
