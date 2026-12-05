@@ -1,0 +1,120 @@
+[
+  {
+    "category": "Power BI Fundamentals",
+    "questions": [
+      {
+        "question": "What is Power BI?",
+        "answer": "Microsoft BI platform to prepare, analyse and visualise data for business decisions."
+      },
+      {
+        "question": "Desktop vs Service?",
+        "answer": "Desktop typically develops models/reports; Service publishes, shares and manages."
+      },
+      {
+        "question": "Main components?",
+        "answer": "Power Query, data model, DAX, Report View, Service."
+      }
+    ]
+  },
+  {
+    "category": "Power Query",
+    "questions": [
+      {
+        "question": "What is ETL?",
+        "answer": "Extract, Transform, Load."
+      },
+      {
+        "question": "How handle missing values and duplicates?",
+        "answer": "Investigate business meaning and apply agreed rules."
+      },
+      {
+        "question": "What if source structure changes?",
+        "answer": "Review source and Applied Steps; transformations may fail."
+      }
+    ]
+  },
+  {
+    "category": "Data Modelling",
+    "questions": [
+      {
+        "question": "Fact vs Dimension?",
+        "answer": "Facts contain events/measurements; dimensions describe filtering/grouping attributes."
+      },
+      {
+        "question": "Explain One-to-Many.",
+        "answer": "One product relates to many sales records."
+      },
+      {
+        "question": "Why Star Schema?",
+        "answer": "Direct dimension-to-fact relationships simplify filtering and analysis."
+      }
+    ]
+  },
+  {
+    "category": "DAX",
+    "questions": [
+      {
+        "question": "Measure vs Calculated Column?",
+        "answer": "Context-evaluated result vs stored row values."
+      },
+      {
+        "question": "COUNTROWS vs DISTINCTCOUNT?",
+        "answer": "Count table records vs distinct column values including BLANK."
+      },
+      {
+        "question": "SUM vs SUMX?",
+        "answer": "Add numeric column vs evaluate and sum a row expression."
+      },
+      {
+        "question": "What is Filter Context?",
+        "answer": "Data considered by an expression."
+      },
+      {
+        "question": "What is CALCULATE?",
+        "answer": "Evaluate an expression in modified filter context."
+      },
+      {
+        "question": "How calculate gross margin?",
+        "answer": "DIVIDE gross profit by sales; format percentage."
+      }
+    ]
+  },
+  {
+    "category": "Data Visualisation",
+    "questions": [
+      {
+        "question": "How choose a visual?",
+        "answer": "Start with the business question; compare categories, trends or detail appropriately."
+      },
+      {
+        "question": "Table vs Matrix?",
+        "answer": "Flat structure vs grouped rows/columns and subtotals."
+      },
+      {
+        "question": "Filter levels?",
+        "answer": "Visual, page and report."
+      }
+    ]
+  },
+  {
+    "category": "Power BI Service",
+    "questions": [
+      {
+        "question": "What is a Semantic Model?",
+        "answer": "Underlying tables, relationships, connections and calculations."
+      },
+      {
+        "question": "Report vs Dashboard?",
+        "answer": "Interactive pages vs single tile canvas in Service."
+      },
+      {
+        "question": "What is a gateway?",
+        "answer": "Secure connection from supported on-premises data sources to cloud services."
+      },
+      {
+        "question": "What is RLS?",
+        "answer": "Rules restricting authorised rows."
+      }
+    ]
+  }
+]

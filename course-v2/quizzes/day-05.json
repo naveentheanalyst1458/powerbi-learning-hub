@@ -1,0 +1,65 @@
+{
+  "title": "Data Modelling Practical",
+  "resultTitle": "Day 5 · Data Modelling Practical",
+  "passPercent": 80,
+  "markCompleteOnPass": false,
+  "scoreStorageKey": "alh-full-course-preview-day-05-score",
+  "questions": [
+    {
+      "question": "Keys unique on both sides indicate?",
+      "options": [
+        "One-to-One",
+        "Many-to-Many",
+        "One-to-Many only",
+        "No relationship"
+      ],
+      "correct": 0,
+      "why": "Both relationship columns are unique."
+    },
+    {
+      "question": "Which model has dimensions directly connected to fact?",
+      "options": [
+        "Workspace",
+        "Star Schema",
+        "Snowflake only",
+        "Unrelated tables"
+      ],
+      "correct": 1,
+      "why": "Star dimensions directly filter fact."
+    },
+    {
+      "question": "What describes a Snowflake Schema?",
+      "options": [
+        "Only one measure",
+        "A single report page",
+        "Related sub-dimensions",
+        "All tables disconnected"
+      ],
+      "correct": 2,
+      "why": "Some dimensions are split into related tables."
+    },
+    {
+      "question": "Recommended direction for our project?",
+      "options": [
+        "Both always",
+        "None",
+        "Circular",
+        "Single"
+      ],
+      "correct": 3,
+      "why": "Single direction keeps filtering predictable."
+    },
+    {
+      "question": "What does the Calendar support?",
+      "options": [
+        "Time-based analysis",
+        "User authentication",
+        "Removing duplicate product IDs",
+        "Report sharing"
+      ],
+      "correct": 0,
+      "why": "It provides consistent date context."
+    }
+  ],
+  "reviewStatus": "consolidated question wording; review in preview"
+}

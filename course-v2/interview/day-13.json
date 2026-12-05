@@ -1,0 +1,26 @@
+[
+  {
+    "question": "How would you explain your training project?",
+    "answer": "Explain objective, source data, cleaning, star schema, measures, visuals and validation; identify it as a training project."
+  },
+  {
+    "question": "Why do report totals differ?",
+    "answer": "Check scope, data quality, relationships, DAX and report filters."
+  },
+  {
+    "question": "What is the difference between SUM and SUMX?",
+    "answer": "Existing numeric column aggregation vs row expression iteration."
+  },
+  {
+    "question": "What should you check if the slicer fails?",
+    "answer": "Relationship, filter direction, interactions and DAX."
+  },
+  {
+    "question": "How do you protect data by branch?",
+    "answer": "Appropriate RLS roles, assignment and verification."
+  },
+  {
+    "question": "What is successful project delivery?",
+    "answer": "Accurate, useful and approved reporting with ongoing maintenance."
+  }
+]

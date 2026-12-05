@@ -1,0 +1,214 @@
+{
+  "title": "Power BI Foundation Course",
+  "days": 13,
+  "totalMinutes": 1170,
+  "contentStatus": "approved in conversation; consolidated staging edition; not integrated",
+  "lessons": [
+    {
+      "id": "day-01",
+      "day": 1,
+      "title": "Introduction to Power BI",
+      "minutes": 90,
+      "sourcePages": "4–11",
+      "status": "approved-in-chat; consolidated for integration review",
+      "pacingMinutes": [
+        5,
+        25,
+        30,
+        20,
+        10
+      ]
+    },
+    {
+      "id": "day-02",
+      "day": 2,
+      "title": "Power Query Basics",
+      "minutes": 90,
+      "sourcePages": "12–17",
+      "status": "approved-in-chat; consolidated for integration review",
+      "pacingMinutes": [
+        5,
+        25,
+        30,
+        20,
+        10
+      ]
+    },
+    {
+      "id": "day-03",
+      "day": 3,
+      "title": "Data Cleaning Using Power Query",
+      "minutes": 90,
+      "sourcePages": "12–17",
+      "status": "approved-in-chat; consolidated for integration review",
+      "pacingMinutes": [
+        5,
+        25,
+        30,
+        20,
+        10
+      ]
+    },
+    {
+      "id": "day-04",
+      "day": 4,
+      "title": "Data Modelling Basics",
+      "minutes": 90,
+      "sourcePages": "18–20",
+      "status": "approved-in-chat; consolidated for integration review",
+      "pacingMinutes": [
+        5,
+        25,
+        30,
+        20,
+        10
+      ]
+    },
+    {
+      "id": "day-05",
+      "day": 5,
+      "title": "Data Modelling Practical",
+      "minutes": 90,
+      "sourcePages": "18–20",
+      "status": "approved-in-chat; consolidated for integration review",
+      "pacingMinutes": [
+        5,
+        25,
+        30,
+        20,
+        10
+      ]
+    },
+    {
+      "id": "day-06",
+      "day": 6,
+      "title": "Introduction to DAX",
+      "minutes": 90,
+      "sourcePages": "21, 24",
+      "status": "approved-in-chat; consolidated for integration review",
+      "pacingMinutes": [
+        5,
+        25,
+        30,
+        20,
+        10
+      ]
+    },
+    {
+      "id": "day-07",
+      "day": 7,
+      "title": "DAX Count Functions",
+      "minutes": 90,
+      "sourcePages": "22–23",
+      "status": "approved-in-chat; consolidated for integration review",
+      "pacingMinutes": [
+        5,
+        25,
+        30,
+        20,
+        10
+      ]
+    },
+    {
+      "id": "day-08",
+      "day": 8,
+      "title": "DAX SUM and SUMX",
+      "minutes": 90,
+      "sourcePages": "23",
+      "status": "approved-in-chat; consolidated for integration review",
+      "pacingMinutes": [
+        5,
+        25,
+        30,
+        20,
+        10
+      ]
+    },
+    {
+      "id": "day-09",
+      "day": 9,
+      "title": "Business Calculations Using DAX",
+      "minutes": 90,
+      "sourcePages": "27; supporting approved concepts",
+      "status": "approved-in-chat; consolidated for integration review",
+      "pacingMinutes": [
+        5,
+        25,
+        30,
+        20,
+        10
+      ]
+    },
+    {
+      "id": "day-10",
+      "day": 10,
+      "title": "Data Visualisations",
+      "minutes": 90,
+      "sourcePages": "27; supporting approved concepts",
+      "status": "approved-in-chat; consolidated for integration review",
+      "pacingMinutes": [
+        5,
+        25,
+        30,
+        20,
+        10
+      ]
+    },
+    {
+      "id": "day-11",
+      "day": 11,
+      "title": "End-to-End Power BI Project",
+      "minutes": 90,
+      "sourcePages": "25–27",
+      "status": "approved-in-chat; consolidated for integration review",
+      "pacingMinutes": [
+        5,
+        20,
+        30,
+        20,
+        15
+      ]
+    },
+    {
+      "id": "day-12",
+      "day": 12,
+      "title": "Power BI Service",
+      "minutes": 90,
+      "sourcePages": "28–30; supporting approved concepts",
+      "status": "approved-in-chat; consolidated for integration review",
+      "pacingMinutes": [
+        5,
+        25,
+        30,
+        20,
+        10
+      ]
+    },
+    {
+      "id": "day-13",
+      "day": 13,
+      "title": "Interview Preparation & Practical Assessment",
+      "minutes": 90,
+      "sourcePages": "Course recap; no new technical concepts",
+      "status": "approved-in-chat; consolidated for integration review",
+      "pacingMinutes": [
+        10,
+        20,
+        0,
+        45,
+        15
+      ]
+    }
+  ],
+  "legacyProgressMapping": {
+    "business-intelligence": "day-01",
+    "intro": "day-01",
+    "policy": "proposal only; retain existing storage until explicit migration approval"
+  },
+  "quizPolicy": {
+    "questions": 5,
+    "passPercent": 80,
+    "completionOnPass": false,
+    "note": "manual completion proposed for staging; existing production rules unchanged"
+  }
+}

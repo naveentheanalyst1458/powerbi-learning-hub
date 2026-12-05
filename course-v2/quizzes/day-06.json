@@ -1,0 +1,65 @@
+{
+  "title": "Introduction to DAX",
+  "resultTitle": "Day 6 · Introduction to DAX",
+  "passPercent": 80,
+  "markCompleteOnPass": false,
+  "scoreStorageKey": "alh-full-course-preview-day-06-score",
+  "questions": [
+    {
+      "question": "What does DAX stand for?",
+      "options": [
+        "Data Analysis Expressions",
+        "Data Access Extension",
+        "Dynamic Analysis Excel",
+        "Direct Analytics Export"
+      ],
+      "correct": 0,
+      "why": "DAX defines calculations."
+    },
+    {
+      "question": "Best for dynamic Total Sales card?",
+      "options": [
+        "Relationship",
+        "Measure",
+        "Calculated table",
+        "CSV file"
+      ],
+      "correct": 1,
+      "why": "Measures evaluate in context."
+    },
+    {
+      "question": "Best for a stored transaction classification?",
+      "options": [
+        "Dashboard",
+        "Gateway",
+        "Calculated Column",
+        "Measure only"
+      ],
+      "correct": 2,
+      "why": "Columns provide row-level fields."
+    },
+    {
+      "question": "What creates a new model table?",
+      "options": [
+        "Slicer",
+        "Measure",
+        "Card",
+        "Calculated Table"
+      ],
+      "correct": 3,
+      "why": "A calculated table is defined using DAX."
+    },
+    {
+      "question": "Why avoid unnecessary calculated columns?",
+      "options": [
+        "They can increase model size",
+        "They delete source records",
+        "They disable all slicers",
+        "They require Service"
+      ],
+      "correct": 0,
+      "why": "Stored values consume model resources."
+    }
+  ],
+  "reviewStatus": "consolidated question wording; review in preview"
+}

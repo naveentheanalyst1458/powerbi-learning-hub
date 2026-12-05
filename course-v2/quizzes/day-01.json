@@ -1,0 +1,65 @@
+{
+  "title": "Introduction to Power BI",
+  "resultTitle": "Day 1 · Introduction to Power BI",
+  "passPercent": 80,
+  "markCompleteOnPass": false,
+  "scoreStorageKey": "alh-full-course-preview-day-01-score",
+  "questions": [
+    {
+      "question": "What is BI for?",
+      "options": [
+        "Support business decisions",
+        "Enter billing transactions",
+        "Replace all databases",
+        "Draw decorative charts"
+      ],
+      "correct": 0,
+      "why": "BI converts information into decision support."
+    },
+    {
+      "question": "Where is data prepared?",
+      "options": [
+        "Workspace roles",
+        "Power Query",
+        "Report View",
+        "Dashboard tiles"
+      ],
+      "correct": 1,
+      "why": "Power Query prepares data."
+    },
+    {
+      "question": "Where are reports typically published?",
+      "options": [
+        "CSV editor",
+        "Model View",
+        "Power BI Service",
+        "Table View"
+      ],
+      "correct": 2,
+      "why": "Service manages online reports."
+    },
+    {
+      "question": "Which role consumes reports?",
+      "options": [
+        "Database table",
+        "CSV file",
+        "DAX expression",
+        "Business user"
+      ],
+      "correct": 3,
+      "why": "Managers use reports to understand performance."
+    },
+    {
+      "question": "What should come first?",
+      "options": [
+        "Business question",
+        "Chart colour",
+        "Publishing",
+        "Deleting records"
+      ],
+      "correct": 0,
+      "why": "Understand the problem before development."
+    }
+  ],
+  "reviewStatus": "consolidated question wording; review in preview"
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is Service?",
+    "answer": "Online publishing, viewing and management platform."
+  },
+  {
+    "question": "What is a Workspace?",
+    "answer": "Environment for organising Power BI content."
+  },
+  {
+    "question": "What is a Semantic Model?",
+    "answer": "Underlying tables, relationships, calculations and data connections."
+  },
+  {
+    "question": "Report vs Dashboard?",
+    "answer": "Interactive pages vs one tile canvas in Service."
+  },
+  {
+    "question": "What is Scheduled Refresh?",
+    "answer": "Updates imported model data at configured intervals."
+  },
+  {
+    "question": "What is a gateway?",
+    "answer": "Secure connection from supported on-premises sources to cloud services."
+  },
+  {
+    "question": "What is RLS?",
+    "answer": "Restricts rows of data accessible to users."
+  },
+  {
+    "question": "What are workspace roles?",
+    "answer": "Admin, Member, Contributor, Viewer."
+  },
+  {
+    "question": "What if refresh fails?",
+    "answer": "Check history, source, credentials, gateway and schema."
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "question": "What are the project steps?",
+    "answer": "Requirements, data understanding, preparation, modelling, KPI design, DAX, report/validation, publish, maintenance."
+  },
+  {
+    "question": "What is a BRD?",
+    "answer": "Document of business objectives, KPIs and deliverables."
+  },
+  {
+    "question": "How validate a report?",
+    "answer": "Compare verified source values and check models, measures and filters."
+  },
+  {
+    "question": "What if values do not match?",
+    "answer": "Check comparable scope, duplicates, missing data, relationships and logic."
+  },
+  {
+    "question": "What is UAT?",
+    "answer": "Business users confirm that requirements are met."
+  },
+  {
+    "question": "What follows development?",
+    "answer": "Review, approval, publish, refresh and maintenance."
+  }
+]

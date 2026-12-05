@@ -1,0 +1,65 @@
+{
+  "title": "Power BI Service",
+  "resultTitle": "Day 12 · Power BI Service",
+  "passPercent": 80,
+  "markCompleteOnPass": false,
+  "scoreStorageKey": "alh-full-course-preview-day-12-score",
+  "questions": [
+    {
+      "question": "Where is a Power BI Dashboard created?",
+      "options": [
+        "Power BI Service",
+        "Power Query Editor",
+        "CSV file",
+        "Model View"
+      ],
+      "correct": 0,
+      "why": "Dashboard is a Service item."
+    },
+    {
+      "question": "What underlies reports?",
+      "options": [
+        "Chart title",
+        "Semantic Model",
+        "Gateway only",
+        "Slicer only"
+      ],
+      "correct": 1,
+      "why": "The model holds data definitions and calculations."
+    },
+    {
+      "question": "Which workspace role is for consumption?",
+      "options": [
+        "Member",
+        "Contributor",
+        "Viewer",
+        "Admin"
+      ],
+      "correct": 2,
+      "why": "Viewers consume content."
+    },
+    {
+      "question": "What connects local source to cloud securely?",
+      "options": [
+        "Card",
+        "COUNTROWS",
+        "Matrix",
+        "Data Gateway"
+      ],
+      "correct": 3,
+      "why": "Gateway connects supported on-premises sources."
+    },
+    {
+      "question": "What restricts branch data access?",
+      "options": [
+        "RLS",
+        "Slicer alone",
+        "Line chart",
+        "Scheduled Refresh"
+      ],
+      "correct": 0,
+      "why": "RLS enforces row access rules."
+    }
+  ],
+  "reviewStatus": "consolidated question wording; review in preview"
+}

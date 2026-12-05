@@ -1,0 +1,65 @@
+{
+  "title": "Data Cleaning Using Power Query",
+  "resultTitle": "Day 3 · Data Cleaning Using Power Query",
+  "passPercent": 80,
+  "markCompleteOnPass": false,
+  "scoreStorageKey": "alh-full-course-preview-day-03-score",
+  "questions": [
+    {
+      "question": "What is the purpose of Trim?",
+      "options": [
+        "Remove surrounding whitespace",
+        "Remove all rows",
+        "Change date format",
+        "Calculate total sales"
+      ],
+      "correct": 0,
+      "why": "Trim standardises text spacing."
+    },
+    {
+      "question": "A unit price is missing. First action?",
+      "options": [
+        "Change it to 1",
+        "Investigate the source and rules",
+        "Always make it zero",
+        "Always delete it"
+      ],
+      "correct": 1,
+      "why": "Missing is not the same as zero."
+    },
+    {
+      "question": "What makes a row a duplicate?",
+      "options": [
+        "Same product alone",
+        "Same branch alone",
+        "Confirmed repeated record at the intended grain",
+        "Same price alone"
+      ],
+      "correct": 2,
+      "why": "Separate transactions can share attributes."
+    },
+    {
+      "question": "What is expected valid row count?",
+      "options": [
+        "13",
+        "12",
+        "11",
+        "10"
+      ],
+      "correct": 3,
+      "why": "One duplicate and two invalid records are excluded."
+    },
+    {
+      "question": "What can break refresh?",
+      "options": [
+        "Renamed required source column",
+        "Report background colour",
+        "Font size",
+        "Chart title"
+      ],
+      "correct": 0,
+      "why": "Query steps reference source structure."
+    }
+  ],
+  "reviewStatus": "consolidated question wording; review in preview"
+}

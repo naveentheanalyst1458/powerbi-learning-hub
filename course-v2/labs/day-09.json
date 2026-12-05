@@ -1,0 +1,53 @@
+{
+  "status": "specification; renderer pending",
+  "activities": [
+    {
+      "type": "profit-calculator",
+      "sales": 23000,
+      "cost": 16100,
+      "salesRange": [
+        0,
+        50000
+      ],
+      "costRange": [
+        0,
+        50000
+      ]
+    },
+    {
+      "type": "branch-filter",
+      "branchValues": {
+        "Bengaluru": [
+          11000,
+          7700
+        ],
+        "Mysuru": [
+          7000,
+          4900
+        ],
+        "Hassan": [
+          5000,
+          3500
+        ]
+      }
+    },
+    {
+      "type": "ytd-explorer",
+      "months": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May"
+      ],
+      "monthlySales": [
+        10000,
+        15000,
+        12000,
+        18000,
+        20000
+      ],
+      "note": "Illustrative, separate from main project"
+    }
+  ]
+}
