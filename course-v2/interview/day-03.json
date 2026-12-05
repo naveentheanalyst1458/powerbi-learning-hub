@@ -1,0 +1,26 @@
+[
+  {
+    "question": "How do you handle nulls?",
+    "answer": "Investigate why values are missing; apply agreed business rules."
+  },
+  {
+    "question": "Null vs error?",
+    "answer": "Null is missing; error is a failed operation."
+  },
+  {
+    "question": "How do you remove duplicates?",
+    "answer": "Verify the grain and key, then remove confirmed duplicate records."
+  },
+  {
+    "question": "Why are data types important?",
+    "answer": "They determine interpretation, calculations and date analysis."
+  },
+  {
+    "question": "Trim vs Clean?",
+    "answer": "Trim removes surrounding whitespace; Clean removes non-printable control characters."
+  },
+  {
+    "question": "What if a source column is renamed?",
+    "answer": "Referencing steps may fail; review the source or query."
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "status": "specification; renderer pending",
+  "activities": [
+    {
+      "type": "relationship-filter",
+      "dimension": "Product",
+      "fact": "Sales",
+      "key": "Product",
+      "control": [
+        "product",
+        "relationship enabled"
+      ],
+      "expectedConnected": {
+        "Rice": 13000,
+        "Milk": 6000,
+        "Fruits": 4000
+      },
+      "expectedDisconnected": 23000
+    }
+  ]
+}

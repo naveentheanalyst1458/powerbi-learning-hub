@@ -1,0 +1,65 @@
+{
+  "title": "Interview Preparation & Practical Assessment",
+  "resultTitle": "Day 13 · Interview Preparation & Practical Assessment",
+  "passPercent": 80,
+  "markCompleteOnPass": false,
+  "scoreStorageKey": "alh-full-course-preview-day-13-score",
+  "questions": [
+    {
+      "question": "Which component prepares data?",
+      "options": [
+        "Power Query",
+        "Power BI Service",
+        "Report View",
+        "DAX measures"
+      ],
+      "correct": 0,
+      "why": "Power Query transforms data."
+    },
+    {
+      "question": "Which relationship connects a unique Product table to multiple sales transactions?",
+      "options": [
+        "No relationship",
+        "One-to-Many",
+        "Many-to-Many",
+        "One-to-One"
+      ],
+      "correct": 1,
+      "why": "One product can appear in many sales."
+    },
+    {
+      "question": "Which function evaluates Quantity × Unit Price per row?",
+      "options": [
+        "COUNTROWS",
+        "DISTINCTCOUNT",
+        "SUMX",
+        "SUM"
+      ],
+      "correct": 2,
+      "why": "SUMX evaluates and adds row results."
+    },
+    {
+      "question": "Best visual for trends?",
+      "options": [
+        "Card",
+        "Pie Chart",
+        "Slicer",
+        "Line Chart"
+      ],
+      "correct": 3,
+      "why": "Line charts show changes over time."
+    },
+    {
+      "question": "Which feature restricts data by branch?",
+      "options": [
+        "Row-Level Security",
+        "Report filter",
+        "Scheduled Refresh",
+        "Data Gateway"
+      ],
+      "correct": 0,
+      "why": "RLS restricts access to authorised rows."
+    }
+  ],
+  "reviewStatus": "consolidated question wording; review in preview"
+}

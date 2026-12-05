@@ -1,0 +1,159 @@
+{
+  "purpose": "derived reference for simulations, not a replacement for raw classroom data",
+  "records": [
+    {
+      "saleId": "S001",
+      "date": "2026-11-01",
+      "branch": "Bengaluru",
+      "product": "Rice",
+      "quantity": 10,
+      "unitPrice": 500,
+      "sales": 5000,
+      "cost": 3500,
+      "grossProfit": 1500
+    },
+    {
+      "saleId": "S002",
+      "date": "2026-11-01",
+      "branch": "Bengaluru",
+      "product": "Milk",
+      "quantity": 15,
+      "unitPrice": 200,
+      "sales": 3000,
+      "cost": 2100,
+      "grossProfit": 900
+    },
+    {
+      "saleId": "S003",
+      "date": "2026-11-02",
+      "branch": "Bengaluru",
+      "product": "Fruits",
+      "quantity": 8,
+      "unitPrice": 250,
+      "sales": 2000,
+      "cost": 1400,
+      "grossProfit": 600
+    },
+    {
+      "saleId": "S004",
+      "date": "2026-11-02",
+      "branch": "Mysuru",
+      "product": "Rice",
+      "quantity": 8,
+      "unitPrice": 500,
+      "sales": 4000,
+      "cost": 2800,
+      "grossProfit": 1200
+    },
+    {
+      "saleId": "S005",
+      "date": "2026-11-03",
+      "branch": "Mysuru",
+      "product": "Milk",
+      "quantity": 10,
+      "unitPrice": 200,
+      "sales": 2000,
+      "cost": 1400,
+      "grossProfit": 600
+    },
+    {
+      "saleId": "S006",
+      "date": "2026-11-03",
+      "branch": "Mysuru",
+      "product": "Fruits",
+      "quantity": 4,
+      "unitPrice": 250,
+      "sales": 1000,
+      "cost": 700,
+      "grossProfit": 300
+    },
+    {
+      "saleId": "S007",
+      "date": "2026-11-04",
+      "branch": "Hassan",
+      "product": "Rice",
+      "quantity": 6,
+      "unitPrice": 500,
+      "sales": 3000,
+      "cost": 2100,
+      "grossProfit": 900
+    },
+    {
+      "saleId": "S008",
+      "date": "2026-11-04",
+      "branch": "Hassan",
+      "product": "Milk",
+      "quantity": 5,
+      "unitPrice": 200,
+      "sales": 1000,
+      "cost": 700,
+      "grossProfit": 300
+    },
+    {
+      "saleId": "S009",
+      "date": "2026-11-05",
+      "branch": "Hassan",
+      "product": "Fruits",
+      "quantity": 4,
+      "unitPrice": 250,
+      "sales": 1000,
+      "cost": 700,
+      "grossProfit": 300
+    },
+    {
+      "saleId": "S010",
+      "date": "2026-11-05",
+      "branch": "Bengaluru",
+      "product": "Rice",
+      "quantity": 2,
+      "unitPrice": 500,
+      "sales": 1000,
+      "cost": 700,
+      "grossProfit": 300
+    }
+  ],
+  "excluded": [
+    {
+      "id": "S011",
+      "reason": "missing price"
+    },
+    {
+      "id": "S012",
+      "reason": "invalid quantity"
+    },
+    {
+      "id": "S005",
+      "reason": "exact duplicate"
+    }
+  ],
+  "expected": {
+    "sales": 23000,
+    "cost": 16100,
+    "grossProfit": 6900,
+    "grossMargin": 0.3,
+    "quantity": 72,
+    "transactions": 10,
+    "byBranchSales": {
+      "Bengaluru": 11000,
+      "Hassan": 5000,
+      "Mysuru": 7000
+    },
+    "byBranchQuantity": {
+      "Bengaluru": 35,
+      "Hassan": 15,
+      "Mysuru": 22
+    },
+    "byProductSales": {
+      "Fruits": 4000,
+      "Milk": 6000,
+      "Rice": 13000
+    },
+    "dailySales": {
+      "2026-11-01": 8000,
+      "2026-11-02": 6000,
+      "2026-11-03": 3000,
+      "2026-11-04": 4000,
+      "2026-11-05": 2000
+    }
+  }
+}

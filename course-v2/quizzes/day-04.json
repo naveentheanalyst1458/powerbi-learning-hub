@@ -1,0 +1,65 @@
+{
+  "title": "Data Modelling Basics",
+  "resultTitle": "Day 4 · Data Modelling Basics",
+  "passPercent": 80,
+  "markCompleteOnPass": false,
+  "scoreStorageKey": "alh-full-course-preview-day-04-score",
+  "questions": [
+    {
+      "question": "What does a Fact Table contain?",
+      "options": [
+        "Business events and measurements",
+        "Only unique product names",
+        "Workspace permissions",
+        "Chart colours"
+      ],
+      "correct": 0,
+      "why": "Facts describe transactions or measurements."
+    },
+    {
+      "question": "What does a dimension usually provide?",
+      "options": [
+        "Report pages",
+        "Descriptive attributes",
+        "Only monetary values",
+        "Refresh schedules"
+      ],
+      "correct": 1,
+      "why": "Dimensions filter and group facts."
+    },
+    {
+      "question": "A primary key must be?",
+      "options": [
+        "A date only",
+        "A measure",
+        "Unique for each record",
+        "Repeated in every row"
+      ],
+      "correct": 2,
+      "why": "It identifies a record."
+    },
+    {
+      "question": "Product unique, Sales repeated: cardinality?",
+      "options": [
+        "One-to-One",
+        "Many-to-Many only",
+        "No relationship possible",
+        "One-to-Many"
+      ],
+      "correct": 3,
+      "why": "One product relates to many sales."
+    },
+    {
+      "question": "What can happen without the relationship?",
+      "options": [
+        "Product selection may not filter Sales",
+        "All records vanish",
+        "Source CSV is deleted",
+        "All costs double automatically"
+      ],
+      "correct": 0,
+      "why": "Filters require an appropriate path."
+    }
+  ],
+  "reviewStatus": "consolidated question wording; review in preview"
+}

@@ -1,0 +1,39 @@
+{
+  "status": "specification; renderer pending",
+  "activities": [
+    {
+      "type": "report-filter",
+      "title": "Explore monthly sales",
+      "data": [
+        {
+          "branch": "Bengaluru",
+          "sales": 350000,
+          "cost": 280000,
+          "target": 300000
+        },
+        {
+          "branch": "Mysuru",
+          "sales": 250000,
+          "cost": 200000,
+          "target": 300000
+        },
+        {
+          "branch": "Hassan",
+          "sales": 150000,
+          "cost": 120000,
+          "target": 200000
+        }
+      ],
+      "controls": [
+        "branch"
+      ],
+      "outputs": [
+        "sales",
+        "profit",
+        "margin",
+        "target achievement"
+      ],
+      "note": "Separate fictional preview"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "status": "specification; renderer pending",
+  "activities": [
+    {
+      "type": "iterator-steps",
+      "rows": [
+        [
+          "Rice",
+          10,
+          500
+        ],
+        [
+          "Milk",
+          15,
+          200
+        ],
+        [
+          "Fruits",
+          8,
+          250
+        ]
+      ],
+      "expected": 10000
+    },
+    {
+      "type": "formula-comparison",
+      "rows": [
+        [
+          "Rice",
+          10,
+          500
+        ],
+        [
+          "Milk",
+          15,
+          200
+        ],
+        [
+          "Fruits",
+          8,
+          250
+        ]
+      ],
+      "editable": "quantity",
+      "correct": "sum of products",
+      "incorrect": "product of sums"
+    },
+    {
+      "type": "measure-filter-comparison",
+      "branchSales": {
+        "Bengaluru": 11000,
+        "Mysuru": 7000,
+        "Hassan": 5000
+      }
+    }
+  ]
+}

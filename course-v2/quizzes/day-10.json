@@ -1,0 +1,65 @@
+{
+  "title": "Data Visualisations",
+  "resultTitle": "Day 10 · Data Visualisations",
+  "passPercent": 80,
+  "markCompleteOnPass": false,
+  "scoreStorageKey": "alh-full-course-preview-day-10-score",
+  "questions": [
+    {
+      "question": "Best chart for trends?",
+      "options": [
+        "Line Chart",
+        "Card",
+        "Matrix",
+        "Slicer"
+      ],
+      "correct": 0,
+      "why": "Line charts show time changes."
+    },
+    {
+      "question": "Best visual for one total?",
+      "options": [
+        "Relationship",
+        "Card",
+        "Pie Chart",
+        "Gateway"
+      ],
+      "correct": 1,
+      "why": "Cards display key values."
+    },
+    {
+      "question": "Grouped row and column summary?",
+      "options": [
+        "Line Chart",
+        "Slicer",
+        "Matrix",
+        "Card"
+      ],
+      "correct": 2,
+      "why": "Matrix supports both groupings."
+    },
+    {
+      "question": "Filter affecting all pages?",
+      "options": [
+        "Visual-level",
+        "Page-level",
+        "None",
+        "Report-level"
+      ],
+      "correct": 3,
+      "why": "Report filters apply across pages."
+    },
+    {
+      "question": "What is a slicer?",
+      "options": [
+        "Visible interactive filter visual",
+        "DAX function",
+        "Data gateway",
+        "Source table"
+      ],
+      "correct": 0,
+      "why": "Slicers allow report users to select values."
+    }
+  ],
+  "reviewStatus": "consolidated question wording; review in preview"
+}

@@ -1,0 +1,58 @@
+{
+  "status": "specification; renderer pending",
+  "activities": [
+    {
+      "type": "mock-interview",
+      "scenarios": [
+        "Higher sales than source",
+        "Slicer not filtering",
+        "Revenue from quantity and price",
+        "Refresh failed",
+        "Branch-specific access"
+      ]
+    },
+    {
+      "type": "assessment-checklist",
+      "minutes": 45,
+      "sections": [
+        {
+          "title": "Data Preparation",
+          "marks": 10,
+          "minutes": 10
+        },
+        {
+          "title": "Data Modelling",
+          "marks": 10,
+          "minutes": 8
+        },
+        {
+          "title": "DAX Calculations",
+          "marks": 15,
+          "minutes": 10
+        },
+        {
+          "title": "Report Development",
+          "marks": 10,
+          "minutes": 12
+        },
+        {
+          "title": "Validation",
+          "marks": 5,
+          "minutes": 5
+        }
+      ]
+    },
+    {
+      "type": "trainer-scorecard",
+      "maxMarks": [
+        10,
+        10,
+        15,
+        10,
+        5
+      ],
+      "practicalPassPercent": null,
+      "feedback": true
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "title": "Power Query Basics",
+  "resultTitle": "Day 2 · Power Query Basics",
+  "passPercent": 80,
+  "markCompleteOnPass": false,
+  "scoreStorageKey": "alh-full-course-preview-day-02-score",
+  "questions": [
+    {
+      "question": "What does ETL stand for?",
+      "options": [
+        "Extract, Transform, Load",
+        "Export, Test, Link",
+        "Edit, Table, List",
+        "Evaluate, Total, Load"
+      ],
+      "correct": 0,
+      "why": "ETL retrieves, prepares and loads data."
+    },
+    {
+      "question": "Which option opens the editor?",
+      "options": [
+        "Report View",
+        "Transform Data",
+        "Publish",
+        "New measure"
+      ],
+      "correct": 1,
+      "why": "Transform Data lets us inspect queries."
+    },
+    {
+      "question": "Where are recorded transformations?",
+      "options": [
+        "Visual filters",
+        "Workspace roles",
+        "Applied Steps",
+        "Slicers"
+      ],
+      "correct": 2,
+      "why": "Applied Steps shows query operations."
+    },
+    {
+      "question": "Does a standard transformation edit the CSV?",
+      "options": [
+        "Always",
+        "Only on refresh",
+        "Only when renamed",
+        "No"
+      ],
+      "correct": 3,
+      "why": "Query results change; source files remain intact."
+    },
+    {
+      "question": "What should you understand first?",
+      "options": [
+        "Meaning of each row",
+        "Which colour to use",
+        "Which chart to pin",
+        "Which report to publish"
+      ],
+      "correct": 0,
+      "why": "Understand the data before cleaning."
+    }
+  ],
+  "reviewStatus": "consolidated question wording; review in preview"
+}

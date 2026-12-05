@@ -1,0 +1,26 @@
+[
+  {
+    "question": "What is BI?",
+    "answer": "Organise, analyse and present data to support business decisions."
+  },
+  {
+    "question": "What is Power BI?",
+    "answer": "A Microsoft BI platform for connecting, preparing, analysing and visualising data."
+  },
+  {
+    "question": "Why do businesses use it?",
+    "answer": "To monitor performance, reduce repetitive reporting and support decisions."
+  },
+  {
+    "question": "What are its main working components?",
+    "answer": "Power Query, model, DAX, Report View and Service."
+  },
+  {
+    "question": "Desktop vs Service?",
+    "answer": "Desktop typically builds reports; Service publishes, shares and manages them."
+  },
+  {
+    "question": "What is the development workflow?",
+    "answer": "Requirements, data, cleaning, modelling, calculations, visuals, validation, publishing."
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "status": "specification; renderer pending",
+  "activities": [
+    {
+      "type": "calculated-column-toggle",
+      "rows": [
+        [
+          "Rice",
+          10,
+          500
+        ],
+        [
+          "Milk",
+          15,
+          200
+        ],
+        [
+          "Fruits",
+          8,
+          250
+        ]
+      ]
+    },
+    {
+      "type": "measure-filter",
+      "branchSales": {
+        "Bengaluru": 11000,
+        "Mysuru": 7000,
+        "Hassan": 5000
+      }
+    },
+    {
+      "type": "calculation-choice",
+      "choices": [
+        "Measure",
+        "Calculated Column",
+        "Calculated Table"
+      ],
+      "scenarios": [
+        "Dynamic total",
+        "Row-level sales amount",
+        "New calendar table"
+      ]
+    }
+  ]
+}
